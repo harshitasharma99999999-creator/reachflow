@@ -1,7 +1,8 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  /* config options here */
   reactStrictMode: true,
+  // Removed 'output: export' — Vercel handles server-side rendering + API routes natively
+  images: { unoptimized: true },
 };
 
 export default nextConfig;
